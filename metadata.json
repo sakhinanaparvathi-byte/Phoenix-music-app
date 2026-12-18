@@ -1,0 +1,6 @@
+{
+  "name": "PHOENIX",
+  "description": "Offline-first native Android music player with adaptive dark glassmorphism, Media3 background playback, playlists, favourites, equalizer, sleep timer, queue editing, and playback speed control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
